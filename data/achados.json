@@ -27,7 +27,7 @@
    "primeiro_em": "2026-11-27T18:50:50+00:00",
    "rota": "SAO-LIS",
    "vendedor": "Mytrip.com",
-   "visto_em": "2026-12-03T13:58:15+00:00",
+   "visto_em": "2026-12-03T19:47:46+00:00",
    "volta": "2027-02-04",
    "voo": "4776"
   },
@@ -62,6 +62,37 @@
    "volta": "2027-02-11",
    "voo": "459"
   },
+  "SAO-MAD-2027-01-28-2027-02-04": {
+   "aeroporto_destino": "MAD",
+   "aeroporto_origem": "GRU",
+   "base_normal": "mes",
+   "cia": "CA",
+   "conferencia": null,
+   "curadoria": null,
+   "desconto": 0.3348,
+   "destino": "MAD",
+   "duracao_min": 1270,
+   "erro_tarifario": false,
+   "escalas_ida": 0,
+   "escalas_volta": 0,
+   "estadia_dias": 7,
+   "fonte": "travelpayouts",
+   "hora_ida": "08:25",
+   "id": "SAO-MAD-2027-01-28-2027-02-04",
+   "ida": "2027-01-28",
+   "link_aviasales": "https://www.aviasales.com/search/SAO2801MAD04021?t=CA18011247001801175700000610GRUMAD18017802001801805400000660MADGRU_1d96e6bc9c60ce0a4ea6316a244b2f52_69912&search_date=03122026&expected_price_uuid=01a23ce6-58e2-8030-6447-d5153e1bb4ed&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=wIUlhVGgDPil0MOOmdxjWg&expected_price_source=share&expected_price_currency=brl&expected_price=4739",
+   "menor_preco_visto": 4739.0,
+   "moeda": "BRL",
+   "origem": "SAO",
+   "preco": 4739.0,
+   "preco_normal": 7124.0,
+   "primeiro_em": "2026-12-03T19:47:46+00:00",
+   "rota": "SAO-MAD",
+   "vendedor": "Kiwi.com",
+   "visto_em": "2026-12-03T19:47:46+00:00",
+   "volta": "2027-02-04",
+   "voo": "898"
+  },
   "SAO-MIA-2026-12-11-2026-12-23": {
    "aeroporto_destino": "MIA",
    "aeroporto_origem": "GRU",
@@ -89,7 +120,7 @@
    "primeiro_em": "2026-11-27T18:50:50+00:00",
    "rota": "SAO-MIA",
    "vendedor": "Turna.com",
-   "visto_em": "2026-12-03T13:58:15+00:00",
+   "visto_em": "2026-12-03T19:47:46+00:00",
    "volta": "2026-12-23",
    "voo": "930"
   },
@@ -120,7 +151,7 @@
    "primeiro_em": "2026-11-28T12:51:02+00:00",
    "rota": "SAO-MIA",
    "vendedor": "Trip.com",
-   "visto_em": "2026-12-03T13:58:15+00:00",
+   "visto_em": "2026-12-03T19:47:46+00:00",
    "volta": "2027-01-31",
    "voo": "6089"
   },
@@ -182,7 +213,7 @@
    "primeiro_em": "2026-11-23T00:52:51+00:00",
    "rota": "SAO-NYC",
    "vendedor": "Gotogate",
-   "visto_em": "2026-12-03T13:58:15+00:00",
+   "visto_em": "2026-12-03T19:47:46+00:00",
    "volta": "2027-04-06",
    "voo": "6081"
   }
