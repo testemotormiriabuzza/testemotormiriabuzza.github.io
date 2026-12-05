@@ -491,7 +491,7 @@
   "preco_normal": 6226.0,
   "rota": "SAO-AMS",
   "status": "ok",
-  "varrida_em": "2026-12-05T01:06:10+00:00"
+  "varrida_em": "2026-12-05T06:59:47+00:00"
  },
  "SAO-BJS": {
   "amostra": 6,
@@ -502,7 +502,7 @@
   "preco_normal": null,
   "rota": "SAO-BJS",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-05T01:06:10+00:00"
+  "varrida_em": "2026-12-05T06:59:47+00:00"
  },
  "SAO-FRA": {
   "amostra": 10,
@@ -513,7 +513,7 @@
   "preco_normal": null,
   "rota": "SAO-FRA",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-05T01:06:10+00:00"
+  "varrida_em": "2026-12-05T06:59:47+00:00"
  },
  "SAO-HKG": {
   "amostra": 3,
@@ -524,13 +524,13 @@
   "preco_normal": null,
   "rota": "SAO-HKG",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-05T01:06:10+00:00"
+  "varrida_em": "2026-12-05T06:59:47+00:00"
  },
  "SAO-IST": {
   "achados": 0,
   "amostra": 109,
   "candidatos": 0,
-  "da_memoria": 84,
+  "da_memoria": 85,
   "dias_historico": 22,
   "erros": 0,
   "menor_preco": 5053.0,
@@ -538,13 +538,13 @@
   "preco_normal": 7006.0,
   "rota": "SAO-IST",
   "status": "ok",
-  "varrida_em": "2026-12-05T01:06:10+00:00"
+  "varrida_em": "2026-12-05T06:59:47+00:00"
  },
  "SAO-LIS": {
   "achados": 0,
-  "amostra": 480,
+  "amostra": 486,
   "candidatos": 0,
-  "da_memoria": 89,
+  "da_memoria": 91,
   "dias_historico": 22,
   "erros": 0,
   "menor_preco": 3814.0,
@@ -552,13 +552,13 @@
   "preco_normal": 4305.0,
   "rota": "SAO-LIS",
   "status": "ok",
-  "varrida_em": "2026-12-05T01:06:10+00:00"
+  "varrida_em": "2026-12-05T06:59:47+00:00"
  },
  "SAO-MAD": {
   "achados": 1,
-  "amostra": 258,
+  "amostra": 261,
   "candidatos": 2,
-  "da_memoria": 99,
+  "da_memoria": 100,
   "dias_historico": 22,
   "erros": 0,
   "menor_preco": 3529.0,
@@ -566,13 +566,13 @@
   "preco_normal": 4362.0,
   "rota": "SAO-MAD",
   "status": "ok",
-  "varrida_em": "2026-12-05T01:06:10+00:00"
+  "varrida_em": "2026-12-05T06:59:47+00:00"
  },
  "SAO-MIA": {
   "achados": 1,
   "amostra": 122,
   "candidatos": 1,
-  "da_memoria": 63,
+  "da_memoria": 62,
   "dias_historico": 22,
   "erros": 0,
   "menor_preco": 2758.0,
@@ -580,7 +580,7 @@
   "preco_normal": 3717.0,
   "rota": "SAO-MIA",
   "status": "ok",
-  "varrida_em": "2026-12-05T01:06:10+00:00"
+  "varrida_em": "2026-12-05T06:59:47+00:00"
  },
  "SAO-MUC": {
   "achados": 0,
@@ -594,35 +594,35 @@
   "preco_normal": 7199.5,
   "rota": "SAO-MUC",
   "status": "ok",
-  "varrida_em": "2026-12-05T01:06:10+00:00"
+  "varrida_em": "2026-12-05T06:59:47+00:00"
  },
  "SAO-NYC": {
   "achados": 1,
-  "amostra": 70,
+  "amostra": 71,
   "candidatos": 1,
-  "da_memoria": 34,
+  "da_memoria": 35,
   "dias_historico": 22,
   "erros": 0,
-  "menor_preco": 2712.0,
+  "menor_preco": 2812.0,
   "meses_com_base": 5,
   "preco_normal": 5132.0,
   "rota": "SAO-NYC",
   "status": "ok",
-  "varrida_em": "2026-12-05T01:06:10+00:00"
+  "varrida_em": "2026-12-05T06:59:47+00:00"
  },
  "SAO-PAR": {
   "achados": 0,
-  "amostra": 35,
+  "amostra": 37,
   "candidatos": 0,
   "da_memoria": 13,
   "dias_historico": 22,
   "erros": 0,
-  "menor_preco": 4197.0,
+  "menor_preco": 4229.0,
   "meses_com_base": 2,
   "preco_normal": 6008.5,
   "rota": "SAO-PAR",
   "status": "ok",
-  "varrida_em": "2026-12-05T01:06:10+00:00"
+  "varrida_em": "2026-12-05T06:59:47+00:00"
  },
  "SAO-SHA": {
   "amostra": 6,
@@ -633,7 +633,7 @@
   "preco_normal": null,
   "rota": "SAO-SHA",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-05T01:06:10+00:00"
+  "varrida_em": "2026-12-05T06:59:47+00:00"
  },
  "SAO-TYO": {
   "achados": 0,
@@ -647,13 +647,13 @@
   "preco_normal": 8851.0,
   "rota": "SAO-TYO",
   "status": "ok",
-  "varrida_em": "2026-12-05T01:06:10+00:00"
+  "varrida_em": "2026-12-05T06:59:47+00:00"
  },
  "SAO-YTO": {
   "achados": 0,
-  "amostra": 16,
+  "amostra": 17,
   "candidatos": 0,
-  "da_memoria": 10,
+  "da_memoria": 9,
   "dias_historico": 22,
   "erros": 0,
   "menor_preco": 4003.0,
@@ -661,6 +661,6 @@
   "preco_normal": 5280.0,
   "rota": "SAO-YTO",
   "status": "ok",
-  "varrida_em": "2026-12-05T01:06:10+00:00"
+  "varrida_em": "2026-12-05T06:59:47+00:00"
  }
 }
