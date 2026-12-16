@@ -1,5 +1,37 @@
 {
- "ativos": {},
+ "ativos": {
+  "SAO-PAR-2027-04-26-2027-05-21": {
+   "aeroporto_destino": "ORY",
+   "aeroporto_origem": "GRU",
+   "base_normal": "rota",
+   "cia": "TP",
+   "conferencia": null,
+   "curadoria": null,
+   "desconto": 0.3113,
+   "destino": "PAR",
+   "duracao_min": 2805,
+   "erro_tarifario": false,
+   "escalas_ida": 1,
+   "escalas_volta": 1,
+   "estadia_dias": 25,
+   "fonte": "travelpayouts",
+   "hora_ida": "20:40",
+   "id": "SAO-PAR-2027-04-26-2027-05-21",
+   "ida": "2027-04-26",
+   "link_aviasales": "https://www.aviasales.com/search/SAO2604PAR21051?t=TP18087720001808841900000865GRUOPOORY18109146001811013000001940ORYOPOGRU_337bc06e2cf23b316b432c6b77c09048_58719&search_date=15122026&expected_price_uuid=01a27923-3801-8040-211e-fd318e98cdab&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=D4f6LbVvF9xiJAYLMQlbtQ&expected_price_source=share&expected_price_currency=brl&expected_price=4079",
+   "menor_preco_visto": 4079.0,
+   "moeda": "BRL",
+   "origem": "SAO",
+   "preco": 4079.0,
+   "preco_normal": 5923.0,
+   "primeiro_em": "2026-12-16T01:59:11+00:00",
+   "rota": "SAO-PAR",
+   "vendedor": "TAP Portugal",
+   "visto_em": "2026-12-16T01:59:11+00:00",
+   "volta": "2027-05-21",
+   "voo": "94"
+  }
+ },
  "expirados": {
   "BSB-LIS-2027-02-22-2027-03-01": {
    "aeroporto_destino": "LIS",
