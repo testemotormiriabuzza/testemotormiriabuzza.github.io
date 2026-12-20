@@ -7,7 +7,7 @@
    "cia": "AZ",
    "conferencia": null,
    "curadoria": null,
-   "desconto": 0.3603,
+   "desconto": 0.3539,
    "destino": "MAD",
    "duracao_min": 2355,
    "erro_tarifario": false,
@@ -23,11 +23,11 @@
    "moeda": "BRL",
    "origem": "SAO",
    "preco": 4459.0,
-   "preco_normal": 6970.5,
+   "preco_normal": 6901.0,
    "primeiro_em": "2026-12-17T04:57:34+00:00",
    "rota": "SAO-MAD",
    "vendedor": "Gotogate",
-   "visto_em": "2026-12-19T20:57:16+00:00",
+   "visto_em": "2026-12-20T03:58:17+00:00",
    "volta": "2027-02-07",
    "voo": "679"
   },
@@ -58,7 +58,7 @@
    "primeiro_em": "2026-12-16T16:48:17+00:00",
    "rota": "SAO-MIA",
    "vendedor": "Gotogate",
-   "visto_em": "2026-12-19T20:57:16+00:00",
+   "visto_em": "2026-12-20T03:58:17+00:00",
    "volta": "2027-02-07",
    "voo": "5563"
   },
@@ -90,7 +90,7 @@
    "primeiro_em": "2026-12-16T16:48:17+00:00",
    "rota": "SAO-PAR",
    "vendedor": "TAP Portugal",
-   "visto_em": "2026-12-19T20:57:16+00:00",
+   "visto_em": "2026-12-20T03:58:17+00:00",
    "volta": "2027-02-05",
    "voo": "094"
   }
