@@ -477,12 +477,12 @@
   "da_memoria": 5,
   "dias_historico": 30,
   "erros": 0,
-  "menor_preco": 4897.0,
+  "menor_preco": 4901.0,
   "meses_com_base": 1,
   "preco_normal": 6231.0,
   "rota": "SAO-AMS",
   "status": "ok",
-  "varrida_em": "2026-12-22T13:38:06+00:00"
+  "varrida_em": "2026-12-22T22:48:39+00:00"
  },
  "SAO-BJS": {
   "achados": 0,
@@ -496,7 +496,7 @@
   "preco_normal": 9158.5,
   "rota": "SAO-BJS",
   "status": "ok",
-  "varrida_em": "2026-12-22T13:38:06+00:00"
+  "varrida_em": "2026-12-22T22:48:39+00:00"
  },
  "SAO-FRA": {
   "amostra": 2,
@@ -507,7 +507,7 @@
   "preco_normal": null,
   "rota": "SAO-FRA",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-22T13:38:06+00:00"
+  "varrida_em": "2026-12-22T22:48:39+00:00"
  },
  "SAO-HKG": {
   "amostra": 6,
@@ -518,13 +518,13 @@
   "preco_normal": null,
   "rota": "SAO-HKG",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-22T13:38:06+00:00"
+  "varrida_em": "2026-12-22T22:48:39+00:00"
  },
  "SAO-IST": {
   "achados": 0,
   "amostra": 126,
   "candidatos": 0,
-  "da_memoria": 60,
+  "da_memoria": 61,
   "dias_historico": 30,
   "erros": 0,
   "menor_preco": 4467.0,
@@ -532,39 +532,39 @@
   "preco_normal": 6504.0,
   "rota": "SAO-IST",
   "status": "ok",
-  "varrida_em": "2026-12-22T13:38:06+00:00"
+  "varrida_em": "2026-12-22T22:48:39+00:00"
  },
  "SAO-LIS": {
   "achados": 0,
-  "amostra": 289,
+  "amostra": 273,
   "candidatos": 0,
-  "da_memoria": 201,
+  "da_memoria": 181,
   "dias_historico": 30,
   "erros": 0,
   "menor_preco": 3814.0,
-  "meses_com_base": 9,
+  "meses_com_base": 7,
   "preco_normal": 4381.5,
   "rota": "SAO-LIS",
   "status": "ok",
-  "varrida_em": "2026-12-22T13:38:06+00:00"
+  "varrida_em": "2026-12-22T22:48:39+00:00"
  },
  "SAO-MAD": {
   "achados": 2,
-  "amostra": 192,
+  "amostra": 185,
   "candidatos": 2,
-  "da_memoria": 101,
+  "da_memoria": 96,
   "dias_historico": 30,
   "erros": 0,
   "menor_preco": 3228.0,
   "meses_com_base": 8,
-  "preco_normal": 4302.0,
+  "preco_normal": 4303.0,
   "rota": "SAO-MAD",
   "status": "ok",
-  "varrida_em": "2026-12-22T13:38:06+00:00"
+  "varrida_em": "2026-12-22T22:48:39+00:00"
  },
  "SAO-MIA": {
   "achados": 1,
-  "amostra": 53,
+  "amostra": 52,
   "candidatos": 2,
   "da_memoria": 30,
   "dias_historico": 30,
@@ -574,7 +574,7 @@
   "preco_normal": 3719.0,
   "rota": "SAO-MIA",
   "status": "ok",
-  "varrida_em": "2026-12-22T13:38:06+00:00"
+  "varrida_em": "2026-12-22T22:48:39+00:00"
  },
  "SAO-MUC": {
   "amostra": 0,
@@ -585,7 +585,7 @@
   "preco_normal": null,
   "rota": "SAO-MUC",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-22T13:38:06+00:00"
+  "varrida_em": "2026-12-22T22:48:39+00:00"
  },
  "SAO-NYC": {
   "achados": 1,
@@ -594,26 +594,26 @@
   "da_memoria": 26,
   "dias_historico": 30,
   "erros": 0,
-  "menor_preco": 2703.0,
-  "meses_com_base": 4,
+  "menor_preco": 2714.0,
+  "meses_com_base": 3,
   "preco_normal": 4927.0,
   "rota": "SAO-NYC",
   "status": "ok",
-  "varrida_em": "2026-12-22T13:38:06+00:00"
+  "varrida_em": "2026-12-22T22:48:39+00:00"
  },
  "SAO-PAR": {
   "achados": 2,
-  "amostra": 83,
+  "amostra": 76,
   "candidatos": 2,
-  "da_memoria": 24,
+  "da_memoria": 18,
   "dias_historico": 30,
   "erros": 0,
-  "menor_preco": 3968.0,
+  "menor_preco": 4034.0,
   "meses_com_base": 6,
   "preco_normal": 5907.0,
   "rota": "SAO-PAR",
   "status": "ok",
-  "varrida_em": "2026-12-22T13:38:06+00:00"
+  "varrida_em": "2026-12-22T22:48:39+00:00"
  },
  "SAO-SHA": {
   "amostra": 11,
@@ -624,21 +624,21 @@
   "preco_normal": null,
   "rota": "SAO-SHA",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-22T13:38:06+00:00"
+  "varrida_em": "2026-12-22T22:48:39+00:00"
  },
  "SAO-TYO": {
   "achados": 0,
-  "amostra": 94,
+  "amostra": 96,
   "candidatos": 0,
   "da_memoria": 66,
   "dias_historico": 30,
   "erros": 0,
-  "menor_preco": 6933.0,
+  "menor_preco": 6941.0,
   "meses_com_base": 3,
   "preco_normal": 8809.0,
   "rota": "SAO-TYO",
   "status": "ok",
-  "varrida_em": "2026-12-22T13:38:06+00:00"
+  "varrida_em": "2026-12-22T22:48:39+00:00"
  },
  "SAO-YTO": {
   "amostra": 9,
@@ -649,6 +649,6 @@
   "preco_normal": null,
   "rota": "SAO-YTO",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-22T13:38:06+00:00"
+  "varrida_em": "2026-12-22T22:48:39+00:00"
  }
 }
