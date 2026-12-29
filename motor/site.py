@@ -15,6 +15,7 @@ CIAS = {
     "SQ": "Singapore Airlines", "AD": "Azul", "G3": "Gol", "CM": "Copa", "AV": "Avianca", "BA": "British Airways",
     "AZ": "ITA Airways", "AT": "Royal Air Maroc", "MS": "EgyptAir", "AR": "Aerolíneas Argentinas",
     "H2": "Sky Airline", "AM": "Aeroméxico", "SK": "SAS", "LO": "LOT", "TS": "Air Transat", "WS": "WestJet",
+    "DM": "Arajet",
 }
 
 

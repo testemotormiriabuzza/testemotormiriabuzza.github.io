@@ -35,6 +35,13 @@ open docs/index.html                  # o site, do jeito que eles vão ver
 
 Se o `diagnostico` mostrar bem mais preços com `mercado=br`, troque `"mercado": null` por `"mercado": "br"` em `config/rotas.json`.
 
+## Versão para quem compra passagem testar
+
+O robô também gera `docs/teste/index.html`, com os mesmos dados. A pessoa vê os achados, consulta a própria viagem
+(rota e mês), diz se compraria e manda a opinião pelo WhatsApp. As respostas ficam só no aparelho dela até ela mandar.
+
+O nome vai no fim do link e não fica gravado no repositório: `https://SEU-SITE/teste/#Ana`.
+
 ## Rotina diária (10 minutos)
 
 - Abra o site e confira os achados "a conferir" clicando em "Ver no Google Flights".

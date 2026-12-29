@@ -15,7 +15,7 @@ import sys
 import time
 from datetime import date, timedelta
 
-from . import conferencia, deteccao, estado as est, historico, observacoes, site
+from . import comprador, conferencia, deteccao, estado as est, historico, observacoes, site
 from .config import (PASTA_DADOS, agora_utc, carregar_config, carregar_env, chave_serpapi, indice_cidades,
                      meses_da_busca, rotas, token_travelpayouts)
 from .fontes import ErroFonte, get_json
@@ -24,6 +24,13 @@ from .fontes import travelpayouts
 
 def _brl(v):
     return "–" if v is None else f"R$ {v:,.0f}".replace(",", ".")
+
+
+def _gerar_sites(estado, status_rotas, config, indice, agora):
+    """Site principal e a versão para quem compra passagem testar (docs/teste/)."""
+    destino = site.gerar(estado, status_rotas, config, indice, agora)
+    comprador.gerar(estado, status_rotas, config, indice, agora)
+    return destino
 
 
 def cmd_rodar(args):
@@ -83,7 +90,7 @@ def cmd_rodar(args):
         conferencia.conferir_pendentes(estado, config, indice, chave_serpapi(), agora)
     est.salvar(estado)
     todas_rotas = est.salvar_status_rotas(status_rotas, agora)
-    destino = site.gerar(estado, todas_rotas, config, indice, agora)
+    destino = _gerar_sites(estado, todas_rotas, config, indice, agora)
 
     novos_ids = set(estado["ativos"]) - antes
     com_dados = sum(1 for s in status_rotas.values() if s["status"] == "ok")
@@ -148,14 +155,14 @@ def cmd_marcar(args):
         print(f"Achado não encontrado: {args.id}. Os IDs estão em data/achados.json.", file=sys.stderr)
         return 1
     est.salvar(estado)
-    site.gerar(estado, est.carregar_status_rotas(), config, indice_cidades(config), agora_utc())
+    _gerar_sites(estado, est.carregar_status_rotas(), config, indice_cidades(config), agora_utc())
     print(f"{alvo['id']}: {args.status}. Site atualizado.")
     return 0
 
 
 def cmd_site(args):
     config = carregar_config()
-    destino = site.gerar(est.carregar(), est.carregar_status_rotas(), config, indice_cidades(config), agora_utc())
+    destino = _gerar_sites(est.carregar(), est.carregar_status_rotas(), config, indice_cidades(config), agora_utc())
     print(f"Site gerado: {destino}")
     return 0
 

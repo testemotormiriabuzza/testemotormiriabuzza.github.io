@@ -5,8 +5,9 @@ import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from unittest import mock
 
-from motor import deteccao, estado as est, site
+from motor import comprador, deteccao, estado as est, historico, observacoes, site
 from motor.conferencia import veredito
 from motor.config import carregar_config, indice_cidades, meses_da_busca, rotas
 from motor.fontes.travelpayouts import normalizar
@@ -151,6 +152,34 @@ class TestConfigESite(unittest.TestCase):
         self.assertEqual(len(dados["achados"]), 1)
         self.assertEqual(dados["achados"][0]["status"], "a_conferir")
         self.assertIn("google.com/travel/flights", dados["achados"][0]["link_google"])
+
+    def test_versao_do_comprador(self):
+        config = carregar_config()
+        agora = datetime(2026, 11, 13, 12, tzinfo=timezone.utc)
+        a = {"id": "SAO-LIS-2027-01-25-2027-02-03", "rota": "SAO-LIS", "ida": "2027-01-25", "volta": "2027-02-03",
+             "preco": 3000.0, "preco_normal": 5000, "desconto": 0.4, "visto_em": agora.isoformat(), "duracao_min": 1500,
+             "primeiro_em": agora.isoformat(), "conferencia": None, "curadoria": None}
+        bilhetes = [bilhete(f"2027-01-{d:02d}", 10, 4000 + d * 10) for d in range(1, 15)]
+        velho = (agora - timedelta(days=11)).isoformat()
+        with tempfile.TemporaryDirectory() as tmp, \
+                mock.patch.object(observacoes, "PASTA", Path(tmp) / "obs"), \
+                mock.patch.object(historico, "PASTA", Path(tmp) / "hist"):
+            observacoes.atualizar("SAO-LIS", bilhetes, agora, hoje=agora.date())
+            (Path(tmp) / "obs" / "RIO-LIS.json").write_text(
+                json.dumps({"2027-01-05|2027-01-15": {"preco": 4000.0, "visto_em": velho}}), encoding="utf-8")
+            destino = comprador.gerar({"ativos": {a["id"]: a}, "expirados": {}}, {}, config, indice_cidades(config),
+                                      agora, destino=Path(tmp) / "i.html")
+            html = destino.read_text(encoding="utf-8")
+        dados = json.loads(html.split('type="application/json">', 1)[1].split("</script>", 1)[0])
+        viagem = dados["viagens"]["SAO-LIS"]
+        resumo, _ = deteccao.detectar("SAO-LIS", bilhetes, config["regras"], config["busca"], hoje=agora.date())
+        self.assertEqual(viagem["normal"], resumo["preco_normal"])  # mesma conta da detecção
+        self.assertEqual(viagem["normal_mes"], {"2027-01": 4075.0})
+        self.assertEqual(viagem["datas"][0][:3], ["2027-01-01", "2027-01-11", 4010.0])
+        self.assertIn("%7Bida%7D", viagem["link"])  # a página troca pela data escolhida
+        self.assertEqual(dados["viagens"]["RIO-LIS"]["datas"], [])  # visto há mais de 10 dias
+        self.assertEqual(dados["achados"][0]["duracao_min"], 1500)
+        self.assertEqual(len(dados["viagens"]), 56)
 
 
 if __name__ == "__main__":
