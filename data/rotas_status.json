@@ -8,18 +8,18 @@
   "preco_normal": null,
   "rota": "BHZ-AMS",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BHZ-BJS": {
   "amostra": 0,
   "da_memoria": 0,
-  "dias_historico": 3,
+  "dias_historico": 2,
   "erros": 0,
   "menor_preco": null,
   "preco_normal": null,
   "rota": "BHZ-BJS",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BHZ-FRA": {
   "amostra": 0,
@@ -30,7 +30,7 @@
   "preco_normal": null,
   "rota": "BHZ-FRA",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BHZ-HKG": {
   "amostra": 0,
@@ -41,7 +41,7 @@
   "preco_normal": null,
   "rota": "BHZ-HKG",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BHZ-IST": {
   "amostra": 0,
@@ -52,21 +52,21 @@
   "preco_normal": null,
   "rota": "BHZ-IST",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BHZ-LIS": {
   "achados": 0,
-  "amostra": 17,
+  "amostra": 18,
   "candidatos": 0,
-  "da_memoria": 7,
+  "da_memoria": 10,
   "dias_historico": 11,
   "erros": 0,
-  "menor_preco": 4373.0,
+  "menor_preco": 4706.0,
   "meses_com_base": 1,
-  "preco_normal": 5017.5,
+  "preco_normal": 5003.0,
   "rota": "BHZ-LIS",
   "status": "ok",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BHZ-MAD": {
   "amostra": 1,
@@ -77,18 +77,18 @@
   "preco_normal": null,
   "rota": "BHZ-MAD",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BHZ-MIA": {
-  "amostra": 3,
-  "da_memoria": 2,
-  "dias_historico": 4,
+  "amostra": 2,
+  "da_memoria": 1,
+  "dias_historico": 5,
   "erros": 0,
   "menor_preco": 3710.0,
   "preco_normal": null,
   "rota": "BHZ-MIA",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BHZ-MUC": {
   "amostra": 0,
@@ -99,29 +99,32 @@
   "preco_normal": null,
   "rota": "BHZ-MUC",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BHZ-NYC": {
-  "amostra": 6,
-  "da_memoria": 5,
+  "achados": 0,
+  "amostra": 22,
+  "candidatos": 0,
+  "da_memoria": 1,
   "dias_historico": 9,
   "erros": 0,
-  "menor_preco": 5041.0,
-  "preco_normal": null,
+  "menor_preco": 4710.0,
+  "meses_com_base": 1,
+  "preco_normal": 5302.75,
   "rota": "BHZ-NYC",
-  "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "status": "ok",
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BHZ-PAR": {
   "amostra": 5,
   "da_memoria": 0,
-  "dias_historico": 4,
+  "dias_historico": 5,
   "erros": 0,
   "menor_preco": 4737.0,
   "preco_normal": null,
   "rota": "BHZ-PAR",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BHZ-SHA": {
   "amostra": 0,
@@ -132,18 +135,18 @@
   "preco_normal": null,
   "rota": "BHZ-SHA",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BHZ-TYO": {
-  "amostra": 1,
-  "da_memoria": 1,
-  "dias_historico": 7,
+  "amostra": 0,
+  "da_memoria": 0,
+  "dias_historico": 6,
   "erros": 0,
-  "menor_preco": 9713.0,
+  "menor_preco": null,
   "preco_normal": null,
   "rota": "BHZ-TYO",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BHZ-YTO": {
   "amostra": 1,
@@ -154,18 +157,18 @@
   "preco_normal": null,
   "rota": "BHZ-YTO",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BSB-AMS": {
-  "amostra": 0,
+  "amostra": 3,
   "da_memoria": 0,
   "dias_historico": 0,
   "erros": 0,
-  "menor_preco": null,
+  "menor_preco": 4481.0,
   "preco_normal": null,
   "rota": "BSB-AMS",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BSB-BJS": {
   "amostra": 0,
@@ -176,18 +179,18 @@
   "preco_normal": null,
   "rota": "BSB-BJS",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BSB-FRA": {
   "amostra": 0,
   "da_memoria": 0,
-  "dias_historico": 2,
+  "dias_historico": 1,
   "erros": 0,
   "menor_preco": null,
   "preco_normal": null,
   "rota": "BSB-FRA",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BSB-HKG": {
   "amostra": 0,
@@ -198,18 +201,18 @@
   "preco_normal": null,
   "rota": "BSB-HKG",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BSB-IST": {
   "amostra": 1,
   "da_memoria": 0,
-  "dias_historico": 4,
+  "dias_historico": 5,
   "erros": 0,
   "menor_preco": 6480.0,
   "preco_normal": null,
   "rota": "BSB-IST",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BSB-LIS": {
   "achados": 0,
@@ -223,18 +226,18 @@
   "preco_normal": 4820.0,
   "rota": "BSB-LIS",
   "status": "ok",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BSB-MAD": {
   "amostra": 0,
   "da_memoria": 0,
-  "dias_historico": 5,
+  "dias_historico": 4,
   "erros": 0,
   "menor_preco": null,
   "preco_normal": null,
   "rota": "BSB-MAD",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BSB-MIA": {
   "amostra": 1,
@@ -245,7 +248,7 @@
   "preco_normal": null,
   "rota": "BSB-MIA",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BSB-MUC": {
   "amostra": 0,
@@ -256,51 +259,51 @@
   "preco_normal": null,
   "rota": "BSB-MUC",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BSB-NYC": {
   "amostra": 2,
   "da_memoria": 0,
-  "dias_historico": 3,
+  "dias_historico": 4,
   "erros": 0,
   "menor_preco": 3801.0,
   "preco_normal": null,
   "rota": "BSB-NYC",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BSB-PAR": {
-  "amostra": 5,
-  "da_memoria": 2,
+  "amostra": 3,
+  "da_memoria": 1,
   "dias_historico": 11,
   "erros": 0,
-  "menor_preco": 4469.0,
+  "menor_preco": 4736.0,
   "preco_normal": null,
   "rota": "BSB-PAR",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BSB-SHA": {
   "amostra": 1,
   "da_memoria": 0,
-  "dias_historico": 7,
+  "dias_historico": 8,
   "erros": 0,
   "menor_preco": 11272.0,
   "preco_normal": null,
   "rota": "BSB-SHA",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BSB-TYO": {
-  "amostra": 1,
-  "da_memoria": 1,
+  "amostra": 0,
+  "da_memoria": 0,
   "dias_historico": 6,
   "erros": 0,
-  "menor_preco": 8255.0,
+  "menor_preco": null,
   "preco_normal": null,
   "rota": "BSB-TYO",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "BSB-YTO": {
   "amostra": 0,
@@ -311,7 +314,7 @@
   "preco_normal": null,
   "rota": "BSB-YTO",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "RIO-AMS": {
   "amostra": 0,
@@ -322,29 +325,29 @@
   "preco_normal": null,
   "rota": "RIO-AMS",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "RIO-BJS": {
-  "amostra": 3,
-  "da_memoria": 1,
+  "amostra": 2,
+  "da_memoria": 0,
   "dias_historico": 8,
   "erros": 0,
   "menor_preco": 9592.0,
   "preco_normal": null,
   "rota": "RIO-BJS",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "RIO-FRA": {
   "amostra": 0,
   "da_memoria": 0,
-  "dias_historico": 3,
+  "dias_historico": 2,
   "erros": 0,
   "menor_preco": null,
   "preco_normal": null,
   "rota": "RIO-FRA",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "RIO-HKG": {
   "amostra": 0,
@@ -355,13 +358,13 @@
   "preco_normal": null,
   "rota": "RIO-HKG",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "RIO-IST": {
   "achados": 0,
-  "amostra": 18,
+  "amostra": 15,
   "candidatos": 0,
-  "da_memoria": 9,
+  "da_memoria": 7,
   "dias_historico": 11,
   "erros": 0,
   "menor_preco": 6152.0,
@@ -369,40 +372,40 @@
   "preco_normal": 7050.25,
   "rota": "RIO-IST",
   "status": "ok",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "RIO-LIS": {
-  "amostra": 8,
-  "da_memoria": 4,
+  "amostra": 7,
+  "da_memoria": 2,
   "dias_historico": 11,
   "erros": 0,
   "menor_preco": 4529.0,
   "preco_normal": null,
   "rota": "RIO-LIS",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "RIO-MAD": {
-  "amostra": 2,
-  "da_memoria": 1,
+  "amostra": 1,
+  "da_memoria": 0,
   "dias_historico": 10,
   "erros": 0,
   "menor_preco": 4731.0,
   "preco_normal": null,
   "rota": "RIO-MAD",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "RIO-MIA": {
-  "amostra": 4,
+  "amostra": 6,
   "da_memoria": 2,
   "dias_historico": 11,
   "erros": 0,
-  "menor_preco": 3492.0,
+  "menor_preco": 3691.0,
   "preco_normal": null,
   "rota": "RIO-MIA",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "RIO-MUC": {
   "amostra": 0,
@@ -413,29 +416,32 @@
   "preco_normal": null,
   "rota": "RIO-MUC",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "RIO-NYC": {
-  "amostra": 10,
-  "da_memoria": 2,
+  "achados": 0,
+  "amostra": 12,
+  "candidatos": 0,
+  "da_memoria": 1,
   "dias_historico": 11,
   "erros": 0,
-  "menor_preco": 2903.0,
-  "preco_normal": null,
+  "menor_preco": 2763.0,
+  "meses_com_base": 0,
+  "preco_normal": 3366.0,
   "rota": "RIO-NYC",
-  "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "status": "ok",
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "RIO-PAR": {
-  "amostra": 8,
-  "da_memoria": 2,
+  "amostra": 9,
+  "da_memoria": 0,
   "dias_historico": 11,
   "erros": 0,
   "menor_preco": 4179.0,
   "preco_normal": null,
   "rota": "RIO-PAR",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "RIO-SHA": {
   "amostra": 0,
@@ -446,10 +452,10 @@
   "preco_normal": null,
   "rota": "RIO-SHA",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "RIO-TYO": {
-  "amostra": 3,
+  "amostra": 4,
   "da_memoria": 4,
   "dias_historico": 11,
   "erros": 0,
@@ -457,18 +463,18 @@
   "preco_normal": null,
   "rota": "RIO-TYO",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "RIO-YTO": {
   "amostra": 1,
   "da_memoria": 1,
-  "dias_historico": 10,
+  "dias_historico": 9,
   "erros": 0,
   "menor_preco": 4923.0,
   "preco_normal": null,
   "rota": "RIO-YTO",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-27T12:47:30+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "SAO-AMS": {
   "achados": 0,
@@ -477,12 +483,12 @@
   "da_memoria": 19,
   "dias_historico": 30,
   "erros": 0,
-  "menor_preco": 4615.0,
+  "menor_preco": 4613.0,
   "meses_com_base": 2,
   "preco_normal": 5561.0,
   "rota": "SAO-AMS",
   "status": "ok",
-  "varrida_em": "2026-12-29T14:40:23+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "SAO-BJS": {
   "achados": 0,
@@ -496,7 +502,7 @@
   "preco_normal": 9012.5,
   "rota": "SAO-BJS",
   "status": "ok",
-  "varrida_em": "2026-12-29T14:40:23+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "SAO-FRA": {
   "amostra": 7,
@@ -507,7 +513,7 @@
   "preco_normal": null,
   "rota": "SAO-FRA",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-29T14:40:23+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "SAO-HKG": {
   "amostra": 4,
@@ -518,11 +524,11 @@
   "preco_normal": null,
   "rota": "SAO-HKG",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-29T14:40:23+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "SAO-IST": {
   "achados": 0,
-  "amostra": 107,
+  "amostra": 113,
   "candidatos": 0,
   "da_memoria": 67,
   "dias_historico": 30,
@@ -532,11 +538,11 @@
   "preco_normal": 6361.5,
   "rota": "SAO-IST",
   "status": "ok",
-  "varrida_em": "2026-12-29T14:40:23+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "SAO-LIS": {
   "achados": 0,
-  "amostra": 151,
+  "amostra": 153,
   "candidatos": 0,
   "da_memoria": 105,
   "dias_historico": 30,
@@ -546,13 +552,13 @@
   "preco_normal": 4381.5,
   "rota": "SAO-LIS",
   "status": "ok",
-  "varrida_em": "2026-12-29T14:40:23+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "SAO-MAD": {
   "achados": 0,
-  "amostra": 165,
+  "amostra": 166,
   "candidatos": 0,
-  "da_memoria": 91,
+  "da_memoria": 94,
   "dias_historico": 30,
   "erros": 0,
   "menor_preco": 3421.0,
@@ -560,21 +566,21 @@
   "preco_normal": 4260.5,
   "rota": "SAO-MAD",
   "status": "ok",
-  "varrida_em": "2026-12-29T14:40:23+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "SAO-MIA": {
   "achados": 1,
-  "amostra": 34,
+  "amostra": 36,
   "candidatos": 1,
   "da_memoria": 26,
   "dias_historico": 30,
   "erros": 0,
-  "menor_preco": 2692.0,
+  "menor_preco": 2691.0,
   "meses_com_base": 3,
   "preco_normal": 3770.5,
   "rota": "SAO-MIA",
   "status": "ok",
-  "varrida_em": "2026-12-29T14:40:23+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "SAO-MUC": {
   "amostra": 0,
@@ -585,25 +591,25 @@
   "preco_normal": null,
   "rota": "SAO-MUC",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-29T14:40:23+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "SAO-NYC": {
   "achados": 1,
-  "amostra": 50,
-  "candidatos": 3,
-  "da_memoria": 28,
+  "amostra": 52,
+  "candidatos": 1,
+  "da_memoria": 29,
   "dias_historico": 30,
   "erros": 0,
-  "menor_preco": 2715.0,
-  "meses_com_base": 3,
+  "menor_preco": 2305.0,
+  "meses_com_base": 4,
   "preco_normal": 4804.0,
   "rota": "SAO-NYC",
   "status": "ok",
-  "varrida_em": "2026-12-29T14:40:23+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "SAO-PAR": {
   "achados": 0,
-  "amostra": 86,
+  "amostra": 90,
   "candidatos": 0,
   "da_memoria": 50,
   "dias_historico": 30,
@@ -613,7 +619,7 @@
   "preco_normal": 5621.0,
   "rota": "SAO-PAR",
   "status": "ok",
-  "varrida_em": "2026-12-29T14:40:23+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "SAO-SHA": {
   "achados": 0,
@@ -627,11 +633,11 @@
   "preco_normal": 8852.5,
   "rota": "SAO-SHA",
   "status": "ok",
-  "varrida_em": "2026-12-29T14:40:23+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "SAO-TYO": {
   "achados": 0,
-  "amostra": 99,
+  "amostra": 100,
   "candidatos": 0,
   "da_memoria": 61,
   "dias_historico": 30,
@@ -641,17 +647,17 @@
   "preco_normal": 8649.5,
   "rota": "SAO-TYO",
   "status": "ok",
-  "varrida_em": "2026-12-29T14:40:23+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  },
  "SAO-YTO": {
   "amostra": 8,
-  "da_memoria": 6,
+  "da_memoria": 5,
   "dias_historico": 30,
   "erros": 0,
   "menor_preco": 4562.0,
   "preco_normal": null,
   "rota": "SAO-YTO",
   "status": "poucos_dados",
-  "varrida_em": "2026-12-29T14:40:23+00:00"
+  "varrida_em": "2026-12-29T18:40:28+00:00"
  }
 }
