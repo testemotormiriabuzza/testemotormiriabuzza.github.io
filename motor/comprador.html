@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Motor de achados · teste</title>
 <meta property="og:title" content="Motor de achados · teste">
-<meta property="og:description" content="Veja se o preço da sua passagem está bom e diga o que achou.">
+<meta property="og:description" content="Veja se o preço da sua passagem está bom.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&family=Fraunces:wght@600&display=swap">
@@ -49,13 +49,8 @@ header, section { display: flex; flex-direction: column; gap: 14px; }
 .btn { font: inherit; font-weight: 700; font-size: 16px; min-height: 46px; display: inline-flex; align-items: center; justify-content: center; text-align: center;
   text-decoration: none; cursor: pointer; border-radius: 10px; padding: 9px 16px; border: 1px solid var(--line); color: var(--ink); background: var(--surface-2); }
 .btn.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); }
-.ask { border-top: 1px solid var(--line); padding-top: 12px; display: flex; flex-direction: column; gap: 10px; }
-.opts { display: flex; flex-wrap: wrap; gap: 8px; }
-.opts .btn { font-weight: 500; background: transparent; }
-.opts .btn[aria-pressed=true] { background: var(--ok-bg); color: var(--ok); border-color: var(--ok); font-weight: 700; }
 label { display: flex; flex-direction: column; gap: 5px; font-size: 15px; font-weight: 500; color: var(--muted); }
-select, input, textarea { font: inherit; font-size: 17px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; width: 100%; min-height: 46px; }
-textarea { resize: vertical; min-height: 84px; }
+select { font: inherit; font-size: 17px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; width: 100%; min-height: 46px; }
 .pick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .pick label:last-child { grid-column: 1 / -1; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
@@ -74,18 +69,18 @@ ul.dates .low { color: var(--accent); font-weight: 700; }
   <header>
     <h1 id="ola">Oi!</h1>
     <p>Esta é uma versão de teste. O motor acompanha preços de passagens internacionais de ida e volta e avisa quando algum fica bem abaixo do normal.</p>
-    <p>Quem compra passagem sempre sabe dizer se ele acerta. Olhe os preços, marque o que achou e mande no final. Leva uns 5 minutos.</p>
+    <p>Veja os achados de agora e consulte a viagem que você quer fazer.</p>
     <p class="small" id="atualizado"></p>
   </header>
 
   <section>
-    <h2>1. Achados de agora</h2>
+    <h2>Achados de agora</h2>
     <p class="muted">Pelo menos 30% abaixo do preço normal da rota. O valor é por pessoa, ida e volta.</p>
     <div id="achados"></div>
   </section>
 
   <section>
-    <h2>2. Veja a sua viagem</h2>
+    <h2>Veja a sua viagem</h2>
     <p class="muted">Escolha uma viagem que você faria ou já fez.</p>
     <div class="pick">
       <label for="origem">Saindo de<select id="origem"></select></label>
@@ -93,16 +88,6 @@ ul.dates .low { color: var(--accent); font-weight: 700; }
       <label for="mes">Mês da ida<select id="mes"></select></label>
     </div>
     <div class="box" id="viagem" aria-live="polite"></div>
-  </section>
-
-  <section>
-    <h2>3. Mande sua opinião</h2>
-    <label for="faltam">Quais viagens você costuma comprar e não achou aqui?<textarea id="faltam" placeholder="Ex.: Brasil, Chile, Orlando"></textarea></label>
-    <label for="livre">O que ficou confuso ou faltou para você usar de verdade?<textarea id="livre"></textarea></label>
-    <p class="small" id="resumo" aria-live="polite"></p>
-    <a class="btn primary" id="enviar" target="_blank" rel="noopener">Mandar pelo WhatsApp</a>
-    <button class="btn" id="copiar" type="button">Copiar o texto</button>
-    <p class="small">O WhatsApp abre com o texto pronto. Escolha a conversa de quem te mandou este link e envie. Nada é enviado sozinho.</p>
   </section>
 
   <p class="small">Os preços mudam a qualquer momento. Confira o valor final no site da compra antes de pagar.</p>
@@ -131,38 +116,9 @@ ul.dates .low { color: var(--accent); font-weight: 700; }
   if (nome) $('ola').textContent = 'Oi, ' + nome + '!';
   $('atualizado').textContent = 'Preços atualizados em ' + quando(new Date(D.gerado_em)) + ', horário de Brasília.';
 
-  // As respostas ficam só neste aparelho, até a pessoa mandar.
-  var CHAVE = 'motor-teste-v1';
-  var R = { achados: {}, normais: {}, faltam: '', livre: '', rota: null };
-  try { Object.assign(R, JSON.parse(localStorage.getItem(CHAVE) || '{}')); } catch (e) {}
-  function salvar() { try { localStorage.setItem(CHAVE, JSON.stringify(R)); } catch (e) {} atualizarEnvio(); }
-
-  function pergunta(texto, opcoes, grupo, chave, descricao, comMotivo) {
-    var box = el('div', 'ask');
-    var opts = el('div', 'opts');
-    opts.setAttribute('role', 'group'); opts.setAttribute('aria-label', texto);
-    var motivo = el('input');
-    motivo.placeholder = 'Por quê? (se quiser)'; motivo.setAttribute('aria-label', 'Por quê?');
-    motivo.addEventListener('input', function () { if (grupo[chave]) { grupo[chave].motivo = motivo.value; salvar(); } });
-    function pintar() {
-      var atual = grupo[chave];
-      opts.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(!!atual && atual.resposta === b.textContent)); });
-      motivo.hidden = !comMotivo || !atual;
-      motivo.value = (atual && atual.motivo) || '';
-    }
-    opcoes.forEach(function (o) {
-      var b = el('button', 'btn', o); b.type = 'button';
-      b.addEventListener('click', function () {
-        if (grupo[chave] && grupo[chave].resposta === o) delete grupo[chave];
-        else grupo[chave] = { descricao: descricao, resposta: o, motivo: (grupo[chave] && grupo[chave].motivo) || '' };
-        pintar(); salvar();
-      });
-      opts.append(b);
-    });
-    box.append(el('p', null, texto), opts, motivo);
-    pintar();
-    return box;
-  }
+  // Lembra a última rota consultada neste aparelho.
+  var CHAVE = 'motor-teste-rota', rotaSalva = '';
+  try { rotaSalva = localStorage.getItem(CHAVE) || ''; } catch (e) {}
 
   function escalas(n) { return n === 0 ? 'direto' : n === 1 ? '1 escala' : n + ' escalas'; }
 
@@ -186,8 +142,6 @@ ul.dates .low { color: var(--accent); font-weight: 700; }
     c.append(el('p', 'small', det.join(' · ')));
     c.append(link('btn primary', 'Ver o preço de agora no Google', a.link_google));
     if (a.link_aviasales) c.append(link('btn', 'Ver esta oferta na Aviasales', a.link_aviasales));
-    c.append(pergunta('Você compraria?', ['Compraria', 'Não compraria', 'O preço já mudou'], R.achados, a.id,
-      rota + ', ' + diaAno(utc(a.ida)) + ' a ' + diaAno(utc(a.volta)) + ', ' + brl.format(a.preco), true));
     return c;
   }
   var lista = D.achados.slice().sort(function (x, y) { return y.desconto - x.desconto; });
@@ -216,7 +170,7 @@ ul.dates .low { color: var(--accent); font-weight: 700; }
     var box = $('viagem'); box.replaceChildren(el('h3', null, rota + (mes ? ' em ' + mesAno(utc(mes + '-15')) : '')));
     var datas = v.datas.filter(function (x) { return !mes || x[0].slice(0, 7) === mes; });
     if (!datas.length) {
-      box.append(el('p', null, 'O motor não viu nenhum preço para esta rota nos últimos dias. Se você faz esta viagem, conte na parte 3.'));
+      box.append(el('p', null, 'O motor não viu nenhum preço para esta rota nos últimos dias.'));
       return;
     }
     var normal = mes && v.normal_mes[mes] ? v.normal_mes[mes] : v.normal;
@@ -242,43 +196,19 @@ ul.dates .low { color: var(--accent); font-weight: 700; }
       box.append(mais);
     }
     box.append(el('p', 'small', 'Toque em uma data para ver o preço de agora no Google. São preços que outros viajantes encontraram nos últimos 10 dias, com qualquer número de escalas. Podem já ter mudado.'));
-    if (normal) box.append(pergunta('Esse preço normal bate com o que você costuma pagar?', ['Bate', 'Costumo pagar menos', 'Costumo pagar mais'],
-      R.normais, o + '-' + d + (mes ? '@' + mes : ''), rota + (mes ? ' em ' + mesAno(utc(mes + '-15')) : '') + ', normal de ' + brl.format(normal), true));
   }
 
   D.origens.forEach(function (o) { $('origem').append(new Option(o.nome, o.codigo)); });
-  var ini = R.rota && D.viagens[R.rota] ? R.rota.split('-') : [D.origens[0].codigo, D.destinos[0].codigo];
+  var ini = D.viagens[rotaSalva] ? rotaSalva.split('-') : [D.origens[0].codigo, D.destinos[0].codigo];
   $('origem').value = ini[0]; preencherDestinos(ini[1]); preencherMeses(); mostrarViagem();
-  function mudouRota() { R.rota = $('origem').value + '-' + $('destino').value; preencherMeses(); mostrarViagem(); salvar(); }
+  function mudouRota() {
+    preencherMeses(); mostrarViagem();
+    try { localStorage.setItem(CHAVE, $('origem').value + '-' + $('destino').value); } catch (e) {}
+  }
   $('origem').addEventListener('change', function () { preencherDestinos($('destino').value); mudouRota(); });
   $('destino').addEventListener('change', mudouRota);
   $('mes').addEventListener('change', function () { mostrarViagem(); });
 
-  function texto() {
-    var linhas = ['Teste do motor de achados' + (nome ? ' · ' + nome : '')];
-    function bloco(titulo, grupo) {
-      var ks = Object.keys(grupo); if (!ks.length) return;
-      linhas.push('', '*' + titulo + '*');
-      ks.forEach(function (k) { var g = grupo[k]; linhas.push('- ' + g.descricao + ': ' + g.resposta + (g.motivo && g.motivo.trim() ? ' (' + g.motivo.trim() + ')' : '')); });
-    }
-    bloco('Achados', R.achados); bloco('Preço normal', R.normais);
-    if (R.faltam.trim()) linhas.push('', '*Viagens que faltam*', R.faltam.trim());
-    if (R.livre.trim()) linhas.push('', '*Confuso ou faltando*', R.livre.trim());
-    return linhas.join('\n');
-  }
-  function atualizarEnvio() {
-    var n = Object.keys(R.achados).length + Object.keys(R.normais).length + (R.faltam.trim() ? 1 : 0) + (R.livre.trim() ? 1 : 0);
-    $('resumo').textContent = n ? (n === 1 ? '1 resposta pronta para mandar.' : n + ' respostas prontas para mandar.') : 'Você ainda não respondeu nada.';
-    $('enviar').href = 'https://wa.me/?text=' + encodeURIComponent(texto());
-  }
-  ['faltam', 'livre'].forEach(function (k) { $(k).value = R[k]; $(k).addEventListener('input', function () { R[k] = $(k).value; salvar(); }); });
-  $('copiar').addEventListener('click', function () {
-    var b = $('copiar');
-    function aviso(t) { b.textContent = t; setTimeout(function () { b.textContent = 'Copiar o texto'; }, 2500); }
-    if (!navigator.clipboard) return aviso('Não deu para copiar aqui');
-    navigator.clipboard.writeText(texto()).then(function () { aviso('Copiado'); }, function () { aviso('Não deu para copiar aqui'); });
-  });
-  atualizarEnvio();
 })();
 </script>
 </body>

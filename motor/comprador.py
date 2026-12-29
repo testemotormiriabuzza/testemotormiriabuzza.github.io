@@ -1,7 +1,6 @@
 """Versão do site para quem compra passagem testar (docs/teste/index.html).
 
-Usa os mesmos dados do site principal, com três diferenças: a pessoa consulta a própria viagem
-(rota e mês), diz se compraria cada achado e manda a opinião pelo WhatsApp.
+Usa os mesmos dados do site principal, em linguagem mais simples, e deixa a pessoa consultar a própria viagem (rota e mês).
 O nome de quem testa vai no fim do link (ex.: /teste/#Ana) e não fica gravado no repositório.
 """
 
