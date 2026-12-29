@@ -27,7 +27,7 @@
    "primeiro_em": "2026-12-23T13:15:25+00:00",
    "rota": "SAO-MIA",
    "vendedor": "Trip.com",
-   "visto_em": "2026-12-29T01:32:56+00:00",
+   "visto_em": "2026-12-29T14:40:23+00:00",
    "volta": "2027-02-08",
    "voo": "5563"
   },
@@ -38,7 +38,7 @@
    "cia": "DM",
    "conferencia": null,
    "curadoria": null,
-   "desconto": 0.331,
+   "desconto": 0.3305,
    "destino": "NYC",
    "duracao_min": 1695,
    "erro_tarifario": false,
@@ -54,11 +54,11 @@
    "moeda": "BRL",
    "origem": "SAO",
    "preco": 2715.0,
-   "preco_normal": 4058.0,
+   "preco_normal": 4055.5,
    "primeiro_em": "2026-12-21T14:30:03+00:00",
    "rota": "SAO-NYC",
    "vendedor": "Kiwi.com",
-   "visto_em": "2026-12-29T01:32:56+00:00",
+   "visto_em": "2026-12-29T14:40:23+00:00",
    "volta": "2027-03-03",
    "voo": "6081"
   }
