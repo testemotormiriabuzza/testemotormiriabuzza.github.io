@@ -2,7 +2,7 @@ name: Motor de achados
 
 on:
   schedule:
-    # A cada 6 horas. São Paulo roda sempre; Rio, BH e Brasília às 00h e 12h UTC (21h e 9h em Brasília).
+    # A cada 6 horas (o GitHub costuma atrasar). São Paulo roda sempre; Rio, BH e Brasília, se a última varredura tiver 11 horas ou mais.
     - cron: "5 0,6,12,18 * * *"
   workflow_dispatch:
     inputs:

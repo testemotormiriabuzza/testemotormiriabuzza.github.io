@@ -43,7 +43,7 @@ def cmd_rodar(args):
     agora = agora_utc()
     agenda = "todas" if args.todas else args.agenda
     origens = [o.strip().upper() for o in args.origem.split(",")] if args.origem else None
-    lista = list(rotas(config, agenda=agenda, hora_utc=agora.hour, origens=origens))
+    lista = list(rotas(config, agenda=agenda, status_rotas=est.carregar_status_rotas(), agora=agora, origens=origens))
     meses = meses_da_busca(config)
     busca, regras = config["busca"], config["regras"]
     print(f"Varrendo {len(lista)} rotas × {len(meses)} meses ({meses[0]} a {meses[-1]})...")

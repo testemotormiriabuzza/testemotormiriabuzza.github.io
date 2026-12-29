@@ -34,8 +34,8 @@
     "pausa_entre_consultas_s": 0.15
   },
   "agenda": {
-    "_sobre": "Prioridade 1 roda em toda execução (a cada 6 horas). Prioridade 2 roda só nas execuções destas horas UTC.",
-    "horas_utc_prioridade_2": [0, 12]
+    "_sobre": "Prioridade 1 roda em toda execução. Prioridade 2 roda quando a última varredura da rota tiver pelo menos este número de horas.",
+    "intervalo_horas_prioridade_2": 11
   },
   "regras": {
     "desconto_minimo": 0.30,

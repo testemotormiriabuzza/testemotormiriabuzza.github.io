@@ -133,8 +133,13 @@ class TestConfigESite(unittest.TestCase):
     def test_rotas_e_agenda(self):
         config = carregar_config()
         self.assertEqual(len(list(rotas(config, "todas"))), 56)
-        self.assertEqual(len(list(rotas(config, "auto", hora_utc=6))), 14)  # só São Paulo
-        self.assertEqual(len(list(rotas(config, "auto", hora_utc=12))), 56)
+        agora = datetime(2026, 12, 29, 14, 40, tzinfo=timezone.utc)  # robô atrasado: não começou às 0h nem às 12h
+        def varridas_ha(horas):
+            quando = (agora - timedelta(hours=horas)).isoformat()
+            return {r["chave"]: {"varrida_em": quando} for r in rotas(config, "todas")}
+        self.assertEqual(len(list(rotas(config, "auto", varridas_ha(6), agora))), 14)  # só São Paulo
+        self.assertEqual(len(list(rotas(config, "auto", varridas_ha(11), agora))), 56)
+        self.assertEqual(len(list(rotas(config, "auto", {}, agora))), 56)  # nunca varridas
         self.assertEqual(len(meses_da_busca(config)), 9)
 
     def test_site_gera_html(self):

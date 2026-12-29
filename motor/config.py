@@ -2,7 +2,7 @@
 
 import json
 import os
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -56,24 +56,27 @@ def meses_da_busca(config, hoje=None):
     return meses
 
 
-def rotas(config, agenda="todas", hora_utc=None, origens=None):
+def rotas(config, agenda="todas", status_rotas=None, agora=None, origens=None):
     """Gera as rotas a pesquisar nesta execução.
 
     agenda="todas": todas as rotas.
-    agenda="auto": prioridade 1 sempre; prioridade 2 só nas horas UTC definidas em config["agenda"].
+    agenda="auto": prioridade 1 sempre; prioridade 2 só se a última varredura da rota (status_rotas) já tiver
+    o intervalo de config["agenda"]. Não depende da hora: o GitHub costuma atrasar o robô em horas.
     origens: lista de códigos para limitar (ex.: ["SAO"]).
     """
-    if hora_utc is None:
-        hora_utc = agora_utc().hour
-    horas_p2 = set(config.get("agenda", {}).get("horas_utc_prioridade_2", [0, 12]))
+    limite = (agora or agora_utc()) - timedelta(hours=config.get("agenda", {}).get("intervalo_horas_prioridade_2", 11))
+    status_rotas = status_rotas or {}
     for orig in config["origens"]:
         if origens and orig["codigo"] not in origens:
             continue
-        if agenda == "auto" and orig.get("prioridade", 1) > 1 and hora_utc not in horas_p2:
-            continue
         for dest in config["destinos"]:
+            chave = f"{orig['codigo']}-{dest['codigo']}"
+            varrida_em = status_rotas.get(chave, {}).get("varrida_em")
+            if (agenda == "auto" and orig.get("prioridade", 1) > 1 and varrida_em
+                    and datetime.fromisoformat(varrida_em) > limite):
+                continue
             yield {
-                "chave": f"{orig['codigo']}-{dest['codigo']}",
+                "chave": chave,
                 "origem": orig,
                 "destino": dest,
                 "prioridade": orig.get("prioridade", 1),
