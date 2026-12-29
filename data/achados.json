@@ -7,7 +7,7 @@
    "cia": "H2",
    "conferencia": null,
    "curadoria": null,
-   "desconto": 0.4324,
+   "desconto": 0.4309,
    "destino": "MIA",
    "duracao_min": 2382,
    "erro_tarifario": false,
@@ -23,11 +23,11 @@
    "moeda": "BRL",
    "origem": "SAO",
    "preco": 3289.0,
-   "preco_normal": 5795.0,
+   "preco_normal": 5779.0,
    "primeiro_em": "2026-12-23T13:15:25+00:00",
    "rota": "SAO-MIA",
    "vendedor": "Trip.com",
-   "visto_em": "2026-12-28T15:47:18+00:00",
+   "visto_em": "2026-12-29T01:32:56+00:00",
    "volta": "2027-02-08",
    "voo": "5563"
   },
@@ -58,7 +58,7 @@
    "primeiro_em": "2026-12-21T14:30:03+00:00",
    "rota": "SAO-NYC",
    "vendedor": "Kiwi.com",
-   "visto_em": "2026-12-28T15:47:18+00:00",
+   "visto_em": "2026-12-29T01:32:56+00:00",
    "volta": "2027-03-03",
    "voo": "6081"
   }
